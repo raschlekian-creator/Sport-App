@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="de" translate="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil - Sports</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="account.css">
+</head>
+<body> 
+     
+    <nav class="topbar">
+        <div class="topbar-left">
+            <div class="logo">Sports</div>
+        </div>
+
+        <div class="topbar-right">
+             <div class="icon-btn" id="settingsBtn" title="Einstellungen">
+                <img src="img/settings.png" alt="Settings">
+            </div>
+
+            <div class="icon-btn" id="topAccountBtn" title="Benutzerprofil">
+                <img src="img/person.png" alt="Profil">
+            </div>
+        </div>
+    </nav>
+
+    <div class="profile-container">
+        <div class="profile-header">
+            <div class="profile-image-wrapper">
+                <img src="https://via.placeholder.com/180" alt="Profilbild" class="profile-image" id="profileImage">
+                <div class="image-upload-overlay" id="imageUploadOverlay">
+                    <span>📷</span>
+                    <input type="file" id="imageUpload" accept="image/*" style="display: none;">
+                </div>
+            </div>
+            <h1 class="profile-name" id="displayName">Pamir Ilisulul</h1>
+            <p class="profile-username" id="displayUsername">Dein Name...</p>
+            
+            <div class="profile-bio">
+                <div class="profile-bio-title">Bio</div>
+                <p id="displayBio">Schreib was über dich...</p>
+            </div>
+
+            <button class="edit-profile-btn" id="editProfileBtn">
+                <span>✏️</span> Profil bearbeiten
+            </button>
+        </div>
+
+        <div class="profile-info">
+            <div class="info-grid">
+                <div class="info-item">
+                    <div class="info-label">Lieblingssport</div>
+                    <div class="info-value highlight" id="displaySport">Dein Lieblingssport...</div>
+                </div>
+                
+                <div class="info-item">
+                    <div class="info-label">Team</div>
+                    <div class="info-value" id="displayTeam">Dein Verein</div>
+                </div>
+                
+                <div class="info-item">
+                    <div class="info-label">Position</div>
+                    <div class="info-value" id="displayPosition">Deine Position</div>
+                </div>
+                
+                <div class="info-item">
+                    <div class="info-label">Mitglied seit</div>
+                    <div class="info-value" id="displayMemberSince">Januar 2023</div>
+                </div>
+                
+                <div class="info-item">
+                    <div class="info-label">Standort</div>
+                    <div class="info-value" id="displayLocation">📍 Basel, Schweiz</div>
+                </div>
+                
+                <div class="info-item">
+                    <div class="info-label">An Events Teilgenommen</div>
+                    <div class="info-value highlight" id="displayGamesPlayed">47</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Edit Modal -->
+    <div class="modal" id="editModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Profil bearbeiten</h2>
+                <button class="modal-close" id="closeModal">&times;</button>
+            </div>
+            
+            <div class="modal-body">
+                <div class="form-group">
+                    <label for="editName">Name</label>
+                    <input type="text" id="editName" placeholder="Dein Name">
+                </div>
+
+                <div class="form-group">
+                    <label for="editUsername">Benutzername</label>
+                    <input type="text" id="editUsername" placeholder="@benutzername">
+                </div>
+
+                <div class="form-group">
+                    <label for="editBio">Bio</label>
+                    <textarea id="editBio" rows="3" placeholder="Erzähle etwas über dich..."></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="editSport">Lieblingssport</label>
+                    <input type="text" id="editSport" placeholder="z.B. 🏐 Volleyball">
+                </div>
+
+                <div class="form-group">
+                    <label for="editTeam">Team</label>
+                    <input type="text" id="editTeam" placeholder="Dein Team">
+                </div>
+
+                <div class="form-group">
+                    <label for="editPosition">Position</label>
+                    <input type="text" id="editPosition" placeholder="Deine Position">
+                </div>
+
+                <div class="form-group">
+                    <label for="editLocation">Standort</label>
+                    <input type="text" id="editLocation" placeholder="📍 Stadt, Land">
+                </div>
+
+                <div class="form-group">
+                    <label for="editGamesPlayed">Spiele gespielt</label>
+                    <input type="number" id="editGamesPlayed" placeholder="0">
+                </div>
+            </div>
+
+            <div class="modal-footer">
+                <button class="btn-cancel" id="cancelBtn">Abbrechen</button>
+                <button class="btn-save" id="saveBtn">Speichern</button>
+            </div>
+        </div>
+    </div>
+
+    <nav class="bottom-bar">
+        <div class="icon-btn" id="accountBtn"><img src="img/person.png" alt="Account"></div>
+        <div class="icon-btn" id="homeBtn"><img src="img/home.png" alt="Home"></div>
+        <div class="icon-btn" id="makerBtn"><img src="img/create.png" alt="Create"></div>
+        <div class="icon-btn" id="chatBtn"><img src="img/chat.png" alt="Chat"></div>
+    </nav>
+    
+    <script src="account.js"></script>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="de" translate="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Einstellungen</title>
+    <link rel="stylesheet" href="settings.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Einstellungen</h1>
+            <p>Verwalte deine Konto- und Anwendungseinstellungen</p>
+        </div>
+
+        <div class="settings-section">
+            <h2 class="section-title">Benachrichtigungen</h2>
+            <div class="setting-item">
+                <div class="setting-info">
+                    <div class="setting-label">E-Mail-Benachrichtigungen</div>
+                    <div class="setting-description">Erhalte Updates per E-Mail</div>
+                </div>
+                <div class="toggle-switch" id="toggle-notifications_email" onclick="toggleSwitch(this)"></div>
+            </div>
+            <div class="setting-item">
+                <div class="setting-info">
+                    <div class="setting-label">Push-Benachrichtigungen</div>
+                    <div class="setting-description">Browser-Benachrichtigungen aktivieren</div>
+                </div>
+                <div class="toggle-switch" id="toggle-notifications_push" onclick="toggleSwitch(this)"></div>
+            </div>
+        </div>
+
+        <div class="settings-section">
+            <h2 class="section-title">Darstellung</h2>
+            <div class="setting-item">
+                <div class="setting-info">
+                    <div class="setting-label">Sprache</div>
+                    <div class="setting-description">Anzeigesprache der Anwendung</div>
+                </div>
+                <select id="select-language">
+                    <option value="de">Deutsch</option>
+                    <option value="en">English</option>
+                    <option value="fr">Français</option>
+                </select>
+            </div>
+            <div class="setting-item">
+                <div class="setting-info">
+                    <div class="setting-label">Animationen</div>
+                    <div class="setting-description">Bewegungseffekte aktivieren</div>
+                </div>
+                <div class="toggle-switch" id="toggle-animations" onclick="toggleSwitch(this)"></div>
+            </div>
+        </div>
+
+        <div class="settings-section">
+            <h2 class="section-title">Sicherheit & Datenschutz</h2>
+            <div class="setting-item">
+                <div class="setting-info">
+                    <div class="setting-label">Profil-Sichtbarkeit</div>
+                    <div class="setting-description">Wer kann dein Profil sehen</div>
+                </div>
+                <select id="select-profile_visibility">
+                    <option value="public">Öffentlich</option>
+                    <option value="friends">Freunde</option>
+                    <option value="private">Privat</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="settings-section">
+            <div class="action-buttons">
+                <button class="btn btn-primary" id="saveSettingsBtn">Änderungen speichern</button>
+                <button class="btn btn-secondary" onclick="loadSettings()">Zurücksetzen</button>
+                <button class="btn btn-danger" id="logoutBtn" style="margin-left: auto;">Abmelden</button>
+            </div>
+        </div>
+    </div>
+
+    <nav class="bottom-bar">
+        <div class="icon-btn" id="accountBtn"><img src="img/person.png" alt="Account"></div>
+        <div class="icon-btn" id="homeBtn"><img src="img/home.png" alt="Home"></div>
+        <div class="icon-btn" id="makerBtn"><img src="img/create.png" alt="Create"></div>
+        <div class="icon-btn" id="chatBtn"><img src="img/chat.png" alt="Chat"></div>
+    </nav>
+
+    <script src="settings.js"></script>
+</body>
+</html>

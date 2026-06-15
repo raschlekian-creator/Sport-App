@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="de" translate="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Details</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="event.css">
+</head>
+<body>
+    <nav class="topbar">
+        <div class="topbar-left">
+            <button class="back-btn" id="backBtn">← Zurück</button>
+        </div>
+        <div class="topbar-right">
+            <div class="icon-btn" id="settingsBtn"><img src="img/settings.png" alt="Settings"></div>
+            <div class="icon-btn" id="topAccountBtn"><img src="img/person.png" alt="Profil"></div>
+        </div>
+    </nav>
+
+    <div class="main-content">
+        <div class="event-hero" id="eventHero">
+            <img class="event-hero-icon" id="heroIcon" src="img/all-sports.png" alt="sport">
+            <div class="event-hero-info">
+                <h1 id="heroTitle">Laden...</h1>
+                <div class="event-meta" id="heroMeta"></div>
+            </div>
+            <span class="event-status-badge" id="heroBadge">Offen</span>
+        </div>
+
+        <div class="detail-grid">
+            <div class="detail-card">
+                <div class="detail-label"><img src="img/calender.png" class="detail-icon"> Datum & Uhrzeit</div>
+                <div class="detail-value" id="detailDate">—</div>
+            </div>
+            <div class="detail-card">
+                <div class="detail-label"><img src="img/location.png" class="detail-icon"> Ort</div>
+                <div class="detail-value" id="detailLocation">—</div>
+            </div>
+            <div class="detail-card">
+                <div class="detail-label"><img src="img/participant.png" class="detail-icon"> Teilnehmer</div>
+                <div class="detail-value" id="detailParticipants">—</div>
+            </div>
+            <div class="detail-card" id="descriptionCard">
+                <div class="detail-label"><img src="img/description.png" class="detail-icon"> Beschreibung</div>
+                <div class="detail-value" id="detailDescription">—</div>
+            </div>
+        </div>
+
+        <div class="join-section">
+            <button class="join-btn-big" id="joinBtn">Anmelden</button>
+        </div>
+
+        <div class="section-title"><img src="img/person.png" class="section-icon"> Erstellt von</div>
+        <div class="creator-card" id="creatorCard">
+            <img class="person-avatar" id="creatorImg" src="https://via.placeholder.com/60" alt="">
+            <div class="person-info">
+                <div class="person-name" id="creatorName">—</div>
+                <div class="person-sub" id="creatorSport">—</div>
+            </div>
+        </div>
+
+        <div class="section-title"><img src="img/angemeldet.png" class="section-icon"> Angemeldete Teilnehmer</div>
+        <div class="participants-list" id="participantsList">
+            <div class="empty-participants">Noch niemand angemeldet.</div>
+        </div>
+    </div>
+
+    <nav class="bottom-bar">
+        <div class="icon-btn" id="accountBtn"><img src="img/person.png" alt="Account"></div>
+        <div class="icon-btn" id="homeBtn"><img src="img/home.png" alt="Home"></div>
+        <div class="icon-btn" id="makerBtn"><img src="img/create.png" alt="Create"></div>
+        <div class="icon-btn" id="chatBtn"><img src="img/chat.png" alt="Chat"></div>
+    </nav>
+
+    <div class="profile-overlay" id="profileOverlay">
+        <div class="profile-overlay-content">
+            <button class="overlay-close" id="overlayClose">×</button>
+            <div class="overlay-header">
+                <img class="overlay-avatar" id="overlayAvatar" src="https://via.placeholder.com/100" alt="">
+                <div>
+                    <div class="overlay-name" id="overlayName">—</div>
+                    <div class="overlay-username" id="overlayUsername">—</div>
+                </div>
+            </div>
+            <div class="overlay-grid">
+                <div class="overlay-item"><div class="overlay-label">Lieblingssport</div><div class="overlay-value" id="overlaySport">—</div></div>
+                <div class="overlay-item"><div class="overlay-label">Team</div><div class="overlay-value" id="overlayTeam">—</div></div>
+                <div class="overlay-item"><div class="overlay-label">Position</div><div class="overlay-value" id="overlayPosition">—</div></div>
+                <div class="overlay-item"><div class="overlay-label">Standort</div><div class="overlay-value" id="overlayLocation">—</div></div>
+                <div class="overlay-item"><div class="overlay-label">Mitglied seit</div><div class="overlay-value" id="overlayMember">—</div></div>
+                <div class="overlay-item"><div class="overlay-label">Events besucht</div><div class="overlay-value" id="overlayEvents">—</div></div>
+            </div>
+            <div class="overlay-bio" id="overlayBio"></div>
+        </div>
+    </div>
+
+    <script src="event.js"></script>
+</body>
+</html>

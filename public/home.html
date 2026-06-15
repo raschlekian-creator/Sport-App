@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="de" translate="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="home.css">
+</head>
+<body>
+    <nav class="topbar">
+        <div class="topbar-left">
+            <div class="logo">Sports</div>
+            <div class="dropdown">
+                <button class="dropdown-toggle">Teamsportarten</button>
+                <div class="dropdown-menu">
+                    <div class="dropdown-item" data-sport=""><img src="img/all-sports.png" class="dropdown-icon"> Alle Sportarten</div>
+                    <div class="dropdown-item" data-sport="volleyball"><img src="img/volleyball.png" class="dropdown-icon"> Volleyball</div>
+                    <div class="dropdown-item" data-sport="fussball"><img src="img/football.png" class="dropdown-icon"> Fußball</div>
+                    <div class="dropdown-item" data-sport="rennen"><img src="img/running.png" class="dropdown-icon"> Rennen</div>
+                    <div class="dropdown-item" data-sport="basketball"><img src="img/basketball.png" class="dropdown-icon"> Basketball</div>
+                </div>
+            </div>
+        </div>
+        <div class="topbar-right">
+            <div class="icon-btn" id="settingsBtn" title="Einstellungen">
+                <img src="img/settings.png" alt="Settings">
+            </div>
+            <div class="icon-btn" id="topAccountBtn" title="Benutzerprofil">
+                <img src="img/person.png" alt="Profil">
+            </div>
+        </div>
+    </nav>
+
+    <div class="main-content">
+        <div class="calendar-section">
+            <h2 class="section-title"><img src="img/calender.png" class="title-icon"> Aktuelle Events</h2>
+        </div>
+        <div class="events-container" id="eventsContainer"></div>
+        <div class="empty-state" id="emptyState" style="display:none;">
+            <div class="empty-icon">📭</div>
+            <h3>Keine Events gefunden</h3>
+            <p>Erstelle dein eigenes Event!</p>
+        </div>
+    </div>
+
+    <nav class="bottom-bar">
+        <div class="icon-btn" id="accountBtn"><img src="img/person.png" alt="Account"></div>
+        <div class="icon-btn" id="homeBtn"><img src="img/home.png" alt="Home"></div>
+        <div class="icon-btn" id="makerBtn"><img src="img/create.png" alt="Create"></div>
+        <div class="icon-btn" id="chatBtn"><img src="img/chat.png" alt="Chat"></div>
+    </nav>
+
+    <script src="home.js"></script>
+</body>
+</html>

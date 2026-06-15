@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="de" translate="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aktivität erstellen</title>
+    <link rel="stylesheet" href="create.css">
+</head>
+<body>
+    <nav class="topbar">
+        <div class="topbar-left">
+            <div class="logo">Sports</div>
+        </div>
+        <div class="topbar-right">
+            <div class="icon-btn" id="settingsBtn" title="Einstellungen">
+                <img src="img/settings.png" alt="Settings">
+            </div>
+            <div class="icon-btn" id="loginBtn" title="Profil">
+                <img src="img/person.png" alt="Profil">
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="header">
+            <h1>Neue Aktivität erstellen</h1>
+            <p>Erstelle ein Event und lade andere ein mitzumachen</p>
+        </div>
+
+        <div class="success-message" id="successMessage">
+            <span class="success-icon">✅</span>
+            <div class="success-text">
+                <h3>Aktivität erfolgreich erstellt!</h3>
+                <p>Du wirst in Kürze weitergeleitet...</p>
+            </div>
+        </div>
+
+        <form class="create-form" id="createActivityForm">
+            <div class="form-group">
+                <label>Sportart <span class="required">*</span></label>
+                <div class="sport-selector">
+                    <label class="sport-option">
+                        <input type="radio" name="sport" value="volleyball" required>
+                        <img src="img/volleyball.png" class="sport-img">
+                        <span class="sport-name">Volleyball</span>
+                    </label>
+                    <label class="sport-option">
+                        <input type="radio" name="sport" value="fussball">
+                        <img src="img/football.png" class="sport-img">
+                        <span class="sport-name">Fußball</span>
+                    </label>
+                    <label class="sport-option">
+                        <input type="radio" name="sport" value="basketball">
+                        <img src="img/basketball.png" class="sport-img">
+                        <span class="sport-name">Basketball</span>
+                    </label>
+                    <label class="sport-option">
+                        <input type="radio" name="sport" value="rennen">
+                        <img src="img/running.png" class="sport-img">
+                        <span class="sport-name">Rennen</span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="title">Event Titel <span class="required">*</span></label>
+                <input type="text" id="title" class="form-input" placeholder="z.B. Volleyball am Strand" required maxlength="50">
+            </div>
+
+            <div class="form-group">
+                <label for="description">Beschreibung</label>
+                <textarea id="description" class="form-textarea" placeholder="Beschreibe dein Event..." maxlength="200"></textarea>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="date">Datum <span class="required">*</span></label>
+                    <input type="date" id="date" class="form-input" required>
+                </div>
+                <div class="form-group">
+                    <label for="time">Uhrzeit <span class="required">*</span></label>
+                    <input type="time" id="time" class="form-input" required>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="location">Ort <span class="required">*</span></label>
+                <input type="text" id="location" class="form-input" placeholder="z.B. Sportplatz Mitte" required maxlength="50">
+            </div>
+
+            <div class="form-group">
+                <label for="maxParticipants">Maximale Teilnehmerzahl <span class="required">*</span></label>
+                <div class="participant-input">
+                    <button type="button" class="participant-btn" onclick="changeParticipants(-2)">-</button>
+                    <input type="number" id="maxParticipants" class="form-input" value="10" min="2" max="50" required>
+                    <button type="button" class="participant-btn" onclick="changeParticipants(2)">+</button>
+                </div>
+            </div>
+
+            <button type="submit" class="submit-btn">Aktivität erstellen</button>
+            <button type="button" class="cancel-btn" onclick="goBack()">Abbrechen</button>
+        </form>
+    </div>
+
+    <nav class="bottom-bar">
+        <div class="icon-btn" id="accountBtn"><img src="img/person.png" alt="Account"></div>
+        <div class="icon-btn" id="homeBtn"><img src="img/home.png" alt="Home"></div>
+        <div class="icon-btn" id="makerBtn"><img src="img/create.png" alt="Create"></div>
+        <div class="icon-btn" id="chatBtn"><img src="img/chat.png" alt="Chat"></div>
+    </nav>
+
+    <script src="create.js"></script>
+</body>
+</html>
